@@ -1,5 +1,5 @@
 
-Trade Service: This service is responsible for handling buy/sell events. It will handle incoming requests for buying and selling assets and will broadcast the events to all connected clients via Redis stream (`trade` channel). It will also store the state of the system in Redis cache, and persist the data in PostgreSQL database.
+Trade Service: This service is responsible for handling buy/sell events. It will handle incoming requests for buying and selling assets and will broadcast the events to all connected clients via Redis stream. It will also store the state of the system in Redis cache, and persist the data in PostgreSQL database.
 
 Payment Service: This service is responsible for handling payment transactions. It will handle incoming requests for payment and will communicate with the Trade Service to confirm the payment and update the state of the system in Redis cache and Postgresql database.
 
